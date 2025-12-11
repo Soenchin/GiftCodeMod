@@ -1,0 +1,19 @@
+# Gradle 构建产生的文件
+.gradle/
+build/
+
+# IDEA 的配置文件 (每个人电脑不一样，不要传)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 游戏运行产生的临时文件 (日志、存档等)
+run/
+logs/
+crash-reports/
+debug/
+
+# 操作系统生成的垃圾文件
+.DS_Store
+Thumbs.db
